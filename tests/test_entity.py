@@ -219,7 +219,7 @@ def test_axis_labels():
     assert e_5.axis_label == "Planck Constant (J s)"
 
 
-@pytest.mark.parametrize("ontology_element", me.mammos_ontology.classes(imported=True))
+@pytest.mark.parametrize("ontology_element", list(me.mammos_ontology.classes(imported=True)))
 def test_all_labels_ontology(ontology_element):
     """Test all labels in the ontology.
 
