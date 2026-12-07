@@ -57,7 +57,7 @@
     }
   ],
   "title": "mammos-entity",
-  "description": "Python package to specify material parameters for MaMMoS simulation suite.",
+  "description": "Data structures enhanced with ontology-based metadata.",
   "upload_type": "software",
   "language": "eng",
   "grants": [
