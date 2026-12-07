@@ -1,6 +1,6 @@
 # mammos-entity
 
-`mammos-entity` provides entities. An **entity** is a quantity, which in addition links the entity to its definition in the [MagMO ontology](https://emmo-repo.github.io/domain-magnetic-materials/). A **quantity** is an object that carries a value and units.
+Data structures enhanced with ontology-based metadata.
 
 | Description   | Badge                                                                                                                                                                                                                                                                                                      |
 |---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
