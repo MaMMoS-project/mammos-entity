@@ -78,7 +78,7 @@ doi: [10.5281/zenodo.15754818](https://doi.org/10.5281/zenodo.15754818).
   year={2025},
   publisher={Zenodo},
   doi={10.5281/zenodo.15754818},
-  url={https://doi.org/10.5281/zenodo.15754818}
+  url={https://github.com/MaMMoS-project/mammos-entity}
 }
 ```
 
