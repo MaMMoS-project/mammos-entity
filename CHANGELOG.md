@@ -6,6 +6,20 @@ This project uses [towncrier](https://towncrier.readthedocs.io/) and the changes
 
 <!-- towncrier release notes start -->
 
+## [mammos-entity 0.15.0](https://github.com/MaMMoS-project/mammos-entity/tree/0.15.0) – 2026-12-07
+
+### Changed
+
+- Removed entity factory of short-hand functions. ([#270](https://github.com/MaMMoS-project/mammos-entity/pull/270))
+- Updated packaged ontology to MagMO 0.0.6 (https://w3id.org/emmo/domain/magnetic-materials/0.0.6/inferred). ([#280](https://github.com/MaMMoS-project/mammos-entity/pull/280))
+- `EntityCollection` HTML output now contains a plain-text fallback, so notebook viewers that drop stylesheets, such as GitHub, show the collection as text instead of unstyled markup. ([#292](https://github.com/MaMMoS-project/mammos-entity/pull/292))
+- The mammos files now contain a new metadata, `ontology`, specifying the IRI and version of the used ontology to generate the files. For yaml and hdf5 files, keys `ontology_label` and `ontology_iri` have been renamed to `label` and `iri`, respectively. All metadata lines in csv files are now commented with the `#` symbol. ([#295](https://github.com/MaMMoS-project/mammos-entity/pull/295))
+
+### Fixed
+
+- Fixed `EntityCollection.metadata()` returning an empty dictionary for nested `EntityCollection` entries; metadata of nested collections is now resolved recursively. ([#286](https://github.com/MaMMoS-project/mammos-entity/pull/286))
+
+
 ## [mammos-entity 0.14.0](https://github.com/MaMMoS-project/mammos-entity/tree/0.14.0) – 2026-08-17
 
 ### Added
