@@ -102,7 +102,7 @@ function installRoot(model, el) {
   return root;
 }
 
-export function render({ model, el }) {
+function render({ model, el }) {
   let root = installRoot(model, el);
 
   const handleCollectionControl = (event) => {
@@ -195,3 +195,5 @@ export function render({ model, el }) {
     model.off("change:root_html", rerender);
   };
 }
+
+export default { render };
