@@ -39,8 +39,8 @@ cd mammos-entity
 
 
 ## Updating shipped ontologies
-This Python packages ship the ontologies EMMO and MagMO to allow offline use. When these ontologies change upstream, it is necessary to manually update the bundled copy and overwrite the files in the directory `src/mammos-entity/ontology`.
+This Python packages ship the [Magnetic Materials Ontology (MagMO)](https://emmo-repo.github.io/domain-magnetic-materials/) to allow offline use. When this ontology changes upstream, it is necessary to manually update the bundled copy and overwrite the file in the directory `src/mammos-entity/ontology`.
 
-- **EMMO**: this can be downloaded from https://w3id.org/emmo/VERSION/inferred by specifying the desired `VERSION`.
-
-- **MagMO**: Download the turtle file `magnetic-materials.ttl` from the [MagneticMaterialsOntology Releases](https://github.com/MaMMoS-project/MagneticMaterialsOntology/releases). No further changes to the file are necessary.
+- Save the inferred ontology from `https://w3id.org/emmo/domain/magnetic-materials/<version>/inferred` as `magmo-inferred.ttl`.
+- Use [ontoconvert](https://github.com/emmo-repo/EMMOntoPy/blob/master/docs/tools-instructions.md#ontoconvert) to convert the ontology to `xml` format by running `pixi run ontoconvert magmo-inferred.ttl magmo-inferred.xml`.
+- Store `magmo-inferred.xml` in `src/mammos_entity/ontology/`.

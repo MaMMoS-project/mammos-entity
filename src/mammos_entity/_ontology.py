@@ -25,7 +25,7 @@ def load_offline_ontology() -> ontopy.ontology.Ontology:
     ontology_dir = (Path(__file__).parent / "ontology").resolve()
     # using pathlib.Path(...).as_uri() causes ontopy to fail on Windows, therefore
     # we construct the file uri manually in the form required for ontopy
-    magmo_ttl = f"file://{ontology_dir / 'magmo-inferred.ttl'!s}"
+    magmo_ttl = f"file://{ontology_dir / 'magmo-inferred.xml'!s}"
     logger.debug("loading magmo from '%s'", magmo_ttl)
     # no internet access is required to resolve the inferred ontology
     magmo = w.get_ontology(magmo_ttl).load()
