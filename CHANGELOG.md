@@ -6,6 +6,13 @@ This project uses [towncrier](https://towncrier.readthedocs.io/) and the changes
 
 <!-- towncrier release notes start -->
 
+## [mammos-entity 0.16.0](https://github.com/MaMMoS-project/mammos-entity/tree/0.16.0) – 2026-12-15
+
+### Misc
+
+- The shipped ontology is now in `xml` format in order to speed up loading. ([#303](https://github.com/MaMMoS-project/mammos-entity/pull/303))
+
+
 ## [mammos-entity 0.15.0](https://github.com/MaMMoS-project/mammos-entity/tree/0.15.0) – 2026-12-07
 
 ### Changed
